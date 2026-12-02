@@ -65,6 +65,7 @@ Competitive Coding Problem Solutions
 | [0410-split-array-largest-sum](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0414-third-maximum-number](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0414-third-maximum-number/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
+| [0475-heaters](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0475-heaters/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0525-contiguous-array/) | Medium |
@@ -138,6 +139,7 @@ Competitive Coding Problem Solutions
 | [0367-valid-perfect-square](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0367-valid-perfect-square/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0410-split-array-largest-sum/) | Hard |
+| [0475-heaters](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0475-heaters/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0528-random-pick-with-weight/) | Medium |
 | [0611-valid-triangle-number](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0611-valid-triangle-number/) | Medium |
 | [0658-find-k-closest-elements](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0658-find-k-closest-elements/) | Medium |
@@ -191,6 +193,7 @@ Competitive Coding Problem Solutions
 | [0350-intersection-of-two-arrays-ii](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0392-is-subsequence](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0392-is-subsequence/) | Easy |
 | [0443-string-compression](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0443-string-compression/) | Medium |
+| [0475-heaters](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0475-heaters/) | Medium |
 | [0567-permutation-in-string](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0567-permutation-in-string/) | Medium |
 | [0611-valid-triangle-number](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0611-valid-triangle-number/) | Medium |
 | [0658-find-k-closest-elements](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0658-find-k-closest-elements/) | Medium |
@@ -416,6 +419,7 @@ Competitive Coding Problem Solutions
 | [0347-top-k-frequent-elements](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0414-third-maximum-number](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0414-third-maximum-number/) | Easy |
+| [0475-heaters](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0475-heaters/) | Medium |
 | [0611-valid-triangle-number](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0611-valid-triangle-number/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0645-set-mismatch](https://github.com/MrBlu1204/Competitive-Coding/tree/main/0645-set-mismatch/) | Easy |
